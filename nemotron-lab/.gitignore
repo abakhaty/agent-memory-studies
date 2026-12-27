@@ -1,0 +1,12 @@
+*.gguf
+*.npz
+*.npy
+*.so
+*.tgz
+*.jsonl
+.venv/
+llama*/
+cache/
+activations/
+frozen/
+__pycache__/

@@ -1,0 +1,50 @@
+{
+  "rank": 32,
+  "rows": 129,
+  "training_prompts": 10000,
+  "selected_l2": 0.04,
+  "validation_grid": [
+    {
+      "l2": 4.0,
+      "nll": 2.416996578492462,
+      "steps": 52,
+      "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "seconds": 9.203671932220459
+    },
+    {
+      "l2": 0.4,
+      "nll": 2.273411794036473,
+      "steps": 52,
+      "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "seconds": 9.040242671966553
+    },
+    {
+      "l2": 0.04,
+      "nll": 2.2295422115371566,
+      "steps": 52,
+      "status": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+      "seconds": 8.48314905166626
+    }
+  ],
+  "train": {
+    "tokens": 58422,
+    "base_nll": 3.394348621368408,
+    "tuned_nll": 2.224002208520135,
+    "base_exact": 1692,
+    "tuned_exact": 2304
+  },
+  "validation": {
+    "tokens": 1166,
+    "base_nll": 3.361741065979004,
+    "tuned_nll": 2.2295422115371566,
+    "base_exact": 37,
+    "tuned_exact": 50
+  },
+  "test": {
+    "tokens": 2921,
+    "base_nll": 2.518697738647461,
+    "tuned_nll": 1.725312679294732,
+    "base_exact": 176,
+    "tuned_exact": 194
+  }
+}

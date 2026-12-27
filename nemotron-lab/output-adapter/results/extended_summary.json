@@ -1,0 +1,15 @@
+{
+  "content_interval_pp": [
+    -2.25,
+    0.25
+  ],
+  "same": 294,
+  "base": {
+    "tokens": 1199,
+    "truncated": 0
+  },
+  "tuned": {
+    "tokens": 1199,
+    "truncated": 0
+  }
+}

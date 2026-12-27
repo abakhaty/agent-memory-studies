@@ -1,0 +1,89 @@
+{
+  "sequence": [
+    {
+      "group": "overall",
+      "n": 500,
+      "base": 176,
+      "tuned": 194,
+      "wins": 21,
+      "losses": 3,
+      "change_pp": 3.6
+    },
+    {
+      "group": "closed",
+      "n": 400,
+      "base": 176,
+      "tuned": 194,
+      "wins": 21,
+      "losses": 3,
+      "change_pp": 4.5
+    },
+    {
+      "group": "other",
+      "n": 100,
+      "base": 0,
+      "tuned": 0,
+      "wins": 0,
+      "losses": 0,
+      "change_pp": 0.0
+    }
+  ],
+  "cluster_resample_percentiles_pp": [
+    1.0,
+    6.8
+  ],
+  "normalized_free": {
+    "group": "closed_free",
+    "n": 80,
+    "base": 47,
+    "tuned": 49,
+    "wins": 4,
+    "losses": 2,
+    "change_pp": 2.5
+  },
+  "control": {
+    "group": "outside",
+    "n": 12,
+    "base": 10,
+    "tuned": 11,
+    "wins": 1,
+    "losses": 0,
+    "change_pp": 8.33
+  },
+  "closed_generation": {
+    "base": {
+      "total_tokens": 232,
+      "truncated": 0,
+      "empty": 0
+    },
+    "tuned": {
+      "total_tokens": 238,
+      "truncated": 0,
+      "empty": 0
+    }
+  },
+  "other_generation": {
+    "base": {
+      "total_tokens": 398,
+      "truncated": 6,
+      "empty": 0
+    },
+    "tuned": {
+      "total_tokens": 376,
+      "truncated": 5,
+      "empty": 0
+    }
+  },
+  "control_generation": {
+    "base": {
+      "total_tokens": 852,
+      "truncated": 5,
+      "empty": 0
+    },
+    "tuned": {
+      "total_tokens": 856,
+      "truncated": 5,
+      "empty": 0
+    }
+  }
+}
