@@ -1,0 +1,34 @@
+{
+  "capacity": {
+    "base": 3,
+    "tuned": 7
+  },
+  "balance": {
+    "base": 6,
+    "tuned": 2
+  },
+  "runs": {
+    "base": 2,
+    "tuned": 3
+  },
+  "split": {
+    "base": 1,
+    "tuned": 2
+  },
+  "margin": {
+    "base": 4,
+    "tuned": 0
+  },
+  "tests": {
+    "base": 2,
+    "tuned": 1
+  },
+  "fees": {
+    "base": 8,
+    "tuned": 8
+  },
+  "signups": {
+    "base": 5,
+    "tuned": 6
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "direct": {
+    "n": 64,
+    "base": {
+      "valid": 63,
+      "matched": 18,
+      "capped": 0,
+      "tokens": 181
+    },
+    "tuned": {
+      "valid": 63,
+      "matched": 18,
+      "capped": 0,
+      "tokens": 173
+    },
+    "wins": 0,
+    "losses": 0
+  },
+  "calc": {
+    "n": 64,
+    "base": {
+      "valid": 0,
+      "matched": 0,
+      "capped": 0,
+      "tokens": 410
+    },
+    "tuned": {
+      "valid": 31,
+      "matched": 15,
+      "capped": 1,
+      "tokens": 622
+    },
+    "wins": 15,
+    "losses": 0
+  },
+  "revision": {
+    "n": 8,
+    "base": {
+      "valid": 0,
+      "matched": 0,
+      "capped": 0,
+      "tokens": 192,
+      "after_unfencing": 8
+    },
+    "tuned": {
+      "valid": 7,
+      "matched": 7,
+      "capped": 0,
+      "tokens": 115,
+      "after_unfencing": 8
+    },
+    "wins": 7,
+    "losses": 0
+  },
+  "code": {
+    "n": 8,
+    "base": {
+      "valid": 0,
+      "matched": 0,
+      "capped": 8,
+      "tokens": 896,
+      "after_unfencing": 0
+    },
+    "tuned": {
+      "valid": 0,
+      "matched": 0,
+      "capped": 8,
+      "tokens": 896,
+      "after_unfencing": 0
+    },
+    "wins": 0,
+    "losses": 0
+  },
+  "sql": {
+    "n": 8,
+    "base": {
+      "valid": null,
+      "matched": 0,
+      "capped": 8,
+      "tokens": 896,
+      "after_unfencing": 0
+    },
+    "tuned": {
+      "valid": null,
+      "matched": 0,
+      "capped": 8,
+      "tokens": 896,
+      "after_unfencing": 0
+    },
+    "wins": 0,
+    "losses": 0
+  },
+  "analysis": {
+    "n": 8,
+    "base": {
+      "valid": null,
+      "matched": null,
+      "capped": 8,
+      "tokens": 1152
+    },
+    "tuned": {
+      "valid": null,
+      "matched": null,
+      "capped": 8,
+      "tokens": 1152
+    }
+  },
+  "flexible": {
+    "n": 64,
+    "base": {
+      "valid": 61,
+      "matched": 31,
+      "correct_literals": 11
+    },
+    "tuned": {
+      "valid": 52,
+      "matched": 29,
+      "correct_literals": 11
+    },
+    "wins": 9,
+    "losses": 11
+  }
+}

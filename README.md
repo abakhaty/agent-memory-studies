@@ -72,4 +72,8 @@ In a separate exploratory check, replacing one quarter of the new practice with 
 
 The studies first appeared on the [agent-memory-studies branch of multi-agent-eval](https://github.com/abakhaty/multi-agent-eval/tree/a0c6e83e3e21ffe1d9146f40c86df136b913a184/agent-memory). This repository preserves those measurements and separates the replication code from the [Hunch or Proof project](https://github.com/abakhaty/multi-agent-eval).
 
+## Related work on Nemotron Bolt
+
+[Did a small adapter improve the answer, or just its format?](nemotron-lab/) Two CPU studies compare a 10,000-example output adapter and a separate attention LoRA experiment against their respective frozen baselines. The second study includes a calculator, multi-turn corrections and code generation.
+
 [Research workflow and AI assistance](AUTHORS.md) · [MIT license](LICENSE)

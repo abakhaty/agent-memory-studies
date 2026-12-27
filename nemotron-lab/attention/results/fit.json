@@ -1,0 +1,50 @@
+{
+  "train_tokens": 8430,
+  "validation_tokens": 1115,
+  "vocabulary": 2207,
+  "cosine": 0.9994820952415466,
+  "epochs": [
+    {
+      "epoch": 0,
+      "training": null,
+      "validation": {
+        "loss": 2.9143311685510813,
+        "accuracy": 0.6538116591928251
+      }
+    },
+    {
+      "epoch": 1,
+      "training": {
+        "loss": 1.7726442171726928,
+        "accuracy": 0.6881376037959668
+      },
+      "validation": {
+        "loss": 1.0752741722381702,
+        "accuracy": 0.6860986547085202
+      }
+    },
+    {
+      "epoch": 2,
+      "training": {
+        "loss": 0.8853510995635218,
+        "accuracy": 0.7195729537366548
+      },
+      "validation": {
+        "loss": 0.8579224862191709,
+        "accuracy": 0.7076233183856502
+      }
+    },
+    {
+      "epoch": 3,
+      "training": {
+        "loss": 0.7398035667969238,
+        "accuracy": 0.7412811387900355
+      },
+      "validation": {
+        "loss": 0.7051487441955661,
+        "accuracy": 0.7381165919282511
+      }
+    }
+  ],
+  "chosen": 3
+}

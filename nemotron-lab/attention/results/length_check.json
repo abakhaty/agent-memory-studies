@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "code",
+    "prompt": "Write just Python. select(rows) should list each pnl >= 54, ignoring dictionaries without that field.",
+    "base_tokens": 311,
+    "base_capped": false,
+    "tuned_tokens": 365,
+    "tuned_capped": false
+  },
+  {
+    "kind": "code",
+    "prompt": "Write just Python. select(rows) should list each wins >= 93, ignoring dictionaries without that field.",
+    "base_tokens": 286,
+    "base_capped": false,
+    "tuned_tokens": 310,
+    "tuned_capped": false
+  },
+  {
+    "kind": "sql",
+    "prompt": "From events report team and total latency for teams with 6 or more rows, in team order. Just SQL.",
+    "base_tokens": 338,
+    "base_capped": false,
+    "tuned_tokens": 546,
+    "tuned_capped": false
+  },
+  {
+    "kind": "sql",
+    "prompt": "From events report team and total latency for teams with 4 or more rows, in team order. Just SQL.",
+    "base_tokens": 388,
+    "base_capped": false,
+    "tuned_tokens": 463,
+    "tuned_capped": false
+  },
+  {
+    "kind": "analysis",
+    "prompt": "People chose whether to join. Activation was 40% among joiners versus 19% otherwise. Is that causal? How to establish impact?",
+    "base_tokens": 600,
+    "base_capped": true,
+    "tuned_tokens": 600,
+    "tuned_capped": true
+  },
+  {
+    "kind": "analysis",
+    "prompt": "People chose whether to join. Renewal was 42% among joiners versus 12% otherwise. Is that causal? How to establish impact?",
+    "base_tokens": 600,
+    "base_capped": true,
+    "tuned_tokens": 600,
+    "tuned_capped": true
+  }
+]
