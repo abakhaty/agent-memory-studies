@@ -1,0 +1,25 @@
+{
+  "original_subset": {
+    "n": 126,
+    "events": 24,
+    "auc": 0.8386437908496732
+  },
+  "fresh_subset": {
+    "n": 127,
+    "events": 29,
+    "auc": 0.8413089373680507
+  },
+  "original_common": {
+    "n": 126,
+    "events": 24,
+    "auc": 0.8386437908496732
+  },
+  "fresh_common": {
+    "n": 126,
+    "events": 28,
+    "auc": 0.8356413994169096
+  },
+  "initial_text_agreement": 110,
+  "event_agreement": 116,
+  "entropy_spearman": 0.9849718785151858
+}

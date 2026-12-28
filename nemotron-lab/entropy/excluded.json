@@ -1,0 +1,46 @@
+[
+  {
+    "id": 162,
+    "reason": "already_foil"
+  },
+  {
+    "id": 358,
+    "reason": "already_foil"
+  },
+  {
+    "id": 563,
+    "reason": "already_foil"
+  },
+  {
+    "id": 638,
+    "reason": "already_foil"
+  },
+  {
+    "id": 773,
+    "reason": "already_foil"
+  },
+  {
+    "id": 774,
+    "reason": "invalid"
+  },
+  {
+    "id": 801,
+    "reason": "already_foil"
+  },
+  {
+    "id": 969,
+    "reason": "invalid"
+  },
+  {
+    "id": 993,
+    "reason": "invalid"
+  },
+  {
+    "id": 999,
+    "reason": "already_foil"
+  },
+  {
+    "id": 1010,
+    "reason": "already_foil"
+  }
+]

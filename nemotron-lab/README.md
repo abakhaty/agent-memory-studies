@@ -1,5 +1,7 @@
 # Did a small Nemotron adapter improve the answer, or just its format?
 
+[Can token entropy predict when a model will take bad advice?](entropy/) This follow-up tests 1,024 arithmetic questions with paired neutral and misleading follow-ups. It includes the token measurements, analysis and replication code.
+
 I tried two ways of adapting NVIDIA Nemotron 3.5 Bolt E2B on CPU. The strongest reason to keep the base model came from a control that took only a few lines of Python.
 
 In the [first study](output-adapter/), a small update to output logits increased exact reference matches from 176 to 194 on 500 synthetic prompts. When I allowed equivalent units and labels on 400 closed questions, the base model answered 267 correctly and the adapter answered 263. That gave me a reason to try changing an internal attention layer and letting Python do the arithmetic.

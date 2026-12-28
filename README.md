@@ -76,4 +76,6 @@ The studies first appeared on the [agent-memory-studies branch of multi-agent-ev
 
 [Did a small adapter improve the answer, or just its format?](nemotron-lab/) Two CPU studies compare a 10,000-example output adapter and a separate attention LoRA experiment against their respective frozen baselines. The second study includes a calculator, multi-turn corrections and code generation.
 
+[Can token entropy predict when a model will take bad advice?](nemotron-lab/entropy/) This follow-up tests 1,024 arithmetic questions with paired neutral and misleading follow-ups. It includes the token measurements, analysis and replication code.
+
 [Research workflow and AI assistance](AUTHORS.md) · [MIT license](LICENSE)
