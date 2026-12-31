@@ -1,0 +1,51 @@
+{
+  "templates_balanced": true,
+  "independent_evidence_checks": 15360,
+  "requests_per_panel": 15360,
+  "steps": 256,
+  "examples_per_fit": 65536,
+  "training_input_tokens_per_batch": 1792,
+  "fits": 160,
+  "prompts_cached": 1856,
+  "raw_tokens": 35822,
+  "raw_batch_seconds": 933.51,
+  "cpu_seconds_basis_direct_lora": [
+    [
+      21.498,
+      3.597,
+      359.434
+    ],
+    [
+      21.19,
+      3.694,
+      348.698
+    ],
+    [
+      19.373,
+      3.446,
+      354.9
+    ],
+    [
+      19.18,
+      3.322,
+      343.082
+    ],
+    [
+      21.842,
+      4.124,
+      394.159
+    ]
+  ],
+  "mean_job_tokens": 13.1375,
+  "extra_file_tokens": [
+    14
+  ],
+  "native": {
+    "n": 256,
+    "agreed": 251,
+    "matched_batch_agreed": 255,
+    "unrestricted_city": 21,
+    "mae": 0.41493,
+    "matched_batch_mae": 0.09592
+  }
+}

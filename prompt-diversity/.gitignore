@@ -1,0 +1,13 @@
+__pycache__/
+.ruff_cache/
+*.gguf
+*.npz
+*.so
+*.tgz
+*.part
+cache/
+fits/
+pred/
+validation/
+llama-b13705/
+llama.cpp-b13705/
